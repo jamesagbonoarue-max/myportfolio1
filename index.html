@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agbonoarue james | full stack developer</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+</head>
+<body>
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#111;
+    color:white;
+}
+
+header{
+    width:100%;
+    position:fixed;
+    background:#1b1b1b;
+    padding:15px 8%;
+    z-index:1000;
+}
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    color:#fff;
+    font-size:30px;
+}
+
+.logo span{
+    color:#00d4ff;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+}
+
+nav ul li{
+    margin-left:25px;
+}
+
+nav ul li a{
+    color:white;
+    text-decoration:none;
+    transition:.3s;
+}
+
+nav ul li a:hover{
+    color:#00d4ff;
+}
+
+.menu-btn{
+    display:none;
+    cursor:pointer;
+    font-size:28px;
+}
+
+.hero{
+    min-height:100vh;
+    display:flex;
+    justify-content:space-around;
+    align-items:center;
+    padding:120px 8%;
+    flex-wrap:wrap;
+}
+
+.hero-text h1{
+    font-size:35px;
+}
+
+.hero-text h2{
+    font-size:55px;
+    color:#00d4ff;
+}
+
+.hero-text h3{
+    margin:10px 0;
+}
+
+.hero-text p{
+    margin:20px 0;
+    max-width:500px;
+}
+
+.btn{
+    display:inline-block;
+    background:#00d4ff;
+    color:black;
+    padding:12px 30px;
+    border-radius:30px;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+.hero-image img{
+    width:320px;
+    border-radius:50%;
+    border:6px solid #00d4ff;
+}
+
+section{
+    padding:80px 10%;
+}
+
+h2{
+    text-align:center;
+    margin-bottom:40px;
+    color:#00d4ff;
+}
+
+.skills-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(150px,1fr));
+    gap:20px;
+}
+
+.card{
+    background:#222;
+    padding:20px;
+    text-align:center;
+    border-radius:10px;
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+    background:#00d4ff;
+    color:black;
+}
+
+.projects{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:20px;
+}
+
+.project-card{
+    background:#222;
+    padding:25px;
+    border-radius:10px;
+}
+
+.project-card:hover{
+    transform:scale(1.05);
+    transition:.3s;
+}
+
+form{
+    max-width:600px;
+    margin:auto;
+}
+
+input,
+textarea{
+    width:100%;
+    margin-bottom:15px;
+    padding:12px;
+    border:none;
+    border-radius:5px;
+}
+
+button{
+    width:100%;
+    padding:14px;
+    background:#00d4ff;
+    border:none;
+    cursor:pointer;
+    font-weight:bold;
+}
+
+footer{
+    text-align:center;
+    padding:20px;
+    background:#1b1b1b;
+}
+
+@media(max-width:768px){
+
+nav ul{
+    display:none;
+    flex-direction:column;
+    background:#222;
+    position:absolute;
+    right:8%;
+    top:60px;
+    width:200px;
+}
+
+nav ul.active{
+    display:flex;
+}
+
+.menu-btn{
+    display:block;
+}
+
+.hero{
+    text-align:center;
+}
+
+.hero-image img{
+    margin-top:40px;
+}
+
+}
+</style>
+<header>
+    <nav>
+        <h2 class="logo">agbonoarue james<span>.</span></h2>
+
+        <ul id="menu">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <div class="menu-btn" onclick="toggleMenu()">☰</div>
+    </nav>
+</header>
+
+<section id="home" class="hero">
+    <div class="hero-text">
+        <h1>Hello, I'm</h1>
+        <h2>Agbonoarue james</h2>
+        <h3>full stack developer</h3>
+
+        <p>
+            Passionate about building modern, responsive,
+            and scalable software solutions.
+        </p>
+
+        <a href="#contact" class="btn">Hire Me</a>
+    </div>
+
+    <div class="hero-image">
+    </div>
+</section>
+
+<section id="about">
+    <h2>About Me</h2>
+
+    <p>
+        I am a full stack developer with a passion for developing
+        web applications and solving real-world problems through
+        technology.
+
+        I enjoy creating responsive websites, APIs, and
+        scalable applications using modern technologies.
+    </p>
+</section>
+
+<section id="skills">
+    <h2>Technical Skills</h2>
+
+    <div class="skills-container">
+
+        <div class="card">HTML5</div>
+        <div class="card">CSS3</div>
+        <div class="card">JavaScript</div>
+        <div class="card">Python</div>
+        <div class="card">Java</div>
+        <div class="card">PHP</div>
+        <div class="card">React</div>
+        <div class="card">Node.js</div>
+        <div class="card">MySQL</div>
+        <div class="card">MongoDB</div>
+        <div class="card">Git</div>
+        <div class="card">REST APIs</div>
+
+    </div>
+</section>
+
+<section id="projects">
+    <h2>Projects</h2>
+
+    <div class="projects">
+
+        <div class="project-card">
+            <h3>Student Management System</h3>
+            <p>
+                A complete web application for managing
+                students, courses, and results.
+            </p>
+        </div>
+
+        <div class="project-card">
+            <h3>E-Commerce Website</h3>
+            <p>
+                Online shopping platform with payment,
+                cart, and authentication features.
+            </p>
+        </div>
+
+        <div class="project-card">
+            <h3>Task Management App</h3>
+            <p>
+                Organize projects, assign tasks,
+                and monitor progress.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<section id="contact">
+
+    <h2>Contact Me</h2>
+
+    <form id="contactForm">
+
+        <input
+            type="text"
+            placeholder="Your Name"
+            required>
+
+        <input
+            type="email"
+            placeholder="Your Email"
+            required>
+
+        <textarea
+            placeholder="Your Message"
+            required></textarea>
+
+        <button type="submit">Send Message</button>
+
+    </form>
+
+</section>
+
+<footer>
+    <p>
+        © 2026 Agbonoarue james |
+        full stack dev
+    </p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
